@@ -1,0 +1,6 @@
+great_expectations>=1.0.0,<2.0.0
+psycopg2-binary
+pandas
+requests
+prometheus_client
+sqlalchemy
